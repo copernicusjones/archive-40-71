@@ -54,6 +54,16 @@ export const siteConfig = {
   /** Edition tiers. Add or edit tiers here; the plate pages read this list. */
   tiers: [
     {
+      id: "8x12",
+      label: '8 × 12 in',
+      longEdge: 12,
+      editionSize: 40,
+      price: 95,
+      border: '1"',
+      note: "Hahnemühle Photo Rag 308gsm · 1\" archival border · hand-numbered COA",
+      checkoutUrl: "",
+    },
+    {
       id: "12x18",
       label: '12 × 18 in',
       longEdge: 18,
@@ -62,6 +72,16 @@ export const siteConfig = {
       border: '1.5"',
       note: "Hahnemühle Photo Rag 308gsm · 1.5\" archival border · hand-numbered COA",
       /** Optional Stripe Payment Link, e.g. https://buy.stripe.com/xxxx */
+      checkoutUrl: "",
+    },
+    {
+      id: "16x24",
+      label: '16 × 24 in',
+      longEdge: 24,
+      editionSize: 15,
+      price: 240,
+      border: '1.5"',
+      note: "Hahnemühle Photo Rag 308gsm · 1.5\" archival border · hand-numbered COA",
       checkoutUrl: "",
     },
     {

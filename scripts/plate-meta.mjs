@@ -8,6 +8,16 @@
  * what the world sees in the URL, so a plate can be renamed editorially without
  * touching the master or breaking the link structure.
  */
+/**
+ * Editorial chapter locks, keyed by source filename stem.
+ * The saturation heuristic mislabels dim tungsten frames as "Color" because a
+ * warm cast is saturated even when the photograph reads as monochrome. When the
+ * machine and the eye disagree, the eye wins and the stem is listed here.
+ */
+export const CHAPTER_OVERRIDES = {
+  "c-train": "Monochrome", // Ten Teams and the Mets — near-mono subway interior
+};
+
 export const SLUG_OVERRIDES = {
   "the-first-snow": "falling-outside-the-perla",
   "a-strangers-destination": "fog-on-fifth-avenue",

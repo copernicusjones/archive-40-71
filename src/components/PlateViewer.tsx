@@ -22,6 +22,9 @@ export function PlateViewer({ plate }: { plate: Plate }) {
 
   const closeInspect = useCallback(() => setInspecting(false), []);
 
+  const printCap = plate.printCap?.maxLongEdge200 ?? Number.POSITIVE_INFINITY;
+  const availableTiers = siteConfig.tiers.filter((t) => t.longEdge <= printCap);
+
   useEffect(() => {
     if (!inspecting) return;
     const onKey = (e: KeyboardEvent) => {
@@ -162,14 +165,13 @@ export function PlateViewer({ plate }: { plate: Plate }) {
         <button
           type="button"
           onClick={() => setAcquire(true)}
-          className="meta-bright border-b border-hair-strong pb-1 transition-colors duration-500 hover:border-paper"
+          className="meta-bright border border-hair-strong px-6 py-3 transition-colors duration-500 hover:border-paper hover:bg-paper/5"
         >
-          Acquire Print
+          Acquire print — from {siteConfig.commerce.currencySymbol}
+          {availableTiers[0]?.price ?? siteConfig.tiers[0].price}
         </button>
         <p className="meta">
-          {siteConfig.tiers
-            .map((t) => `${t.label} · edition of ${t.editionSize}`)
-            .join("  /  ")}
+          {availableTiers.map((t) => `${t.label} · edition of ${t.editionSize}`).join("  /  ")}
         </p>
       </div>
 

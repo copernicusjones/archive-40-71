@@ -27,7 +27,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 import exifr from "exifr";
-import { SLUG_OVERRIDES } from "./plate-meta.mjs";
+import { CHAPTER_OVERRIDES, SLUG_OVERRIDES } from "./plate-meta.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const RAW_DIR = path.join(ROOT, "raw_uploads");
@@ -124,11 +124,22 @@ async function detectChapter(file) {
   if (total === 0) return { chapter: "Monochrome", meanSat: 0, colorfulRatio: 0 };
   const meanSat = satSum / total;
   const colorfulRatio = colorful / total;
-  const isColor = colorfulRatio > 0.12 || meanSat > 0.14;
+  // Both signals must agree: a dim tungsten interior is "saturated" yet reads
+  // as monochrome on the wall, so ratio alone is not enough to call it Color.
+  const isColor = colorfulRatio > 0.25 && meanSat > 0.12;
   return {
     chapter: isColor ? "Color" : "Monochrome",
     meanSat: Number(meanSat.toFixed(4)),
     colorfulRatio: Number(colorfulRatio.toFixed(4)),
+  };
+}
+
+/** Largest honest long edge for this master: /300 for close viewing, /200 for wall scale. */
+function printCapFor(masterWidth) {
+  if (!masterWidth) return null;
+  return {
+    maxLongEdge300: Math.floor(masterWidth / 300),
+    maxLongEdge200: Math.floor(masterWidth / 200),
   };
 }
 
@@ -296,7 +307,9 @@ async function main() {
         slug,
         title: existing?.title ?? titleFromSlug(slug),
         series: existing?.series ?? "series-01",
-        chapter: existing?.chapterLocked ? existing.chapter : chapterInfo.chapter,
+        chapter: existing?.chapterLocked
+          ? existing.chapter
+          : (CHAPTER_OVERRIDES[stem] ?? chapterInfo.chapter),
         chapterLocked: existing?.chapterLocked ?? false,
         chapterSignal: {
           meanSaturation: chapterInfo.meanSat,
@@ -308,6 +321,7 @@ async function main() {
         exif,
         aspect: media.aspect,
         masterWidth: media.width,
+        printCap: printCapFor(media.width),
         masterHeight: media.height,
         sourceFile: filename,
         sourceStem: stem,

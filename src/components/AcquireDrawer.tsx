@@ -36,6 +36,16 @@ export function AcquireDrawer({
     };
   }, [open, onClose]);
 
+  // Mounted only while open: a closed drawer should not leave 460px of
+  // off-canvas panel in the document (it confuses screenshots and assistive tech).
+  if (!open) return null;
+
+  // Never offer a size the master cannot carry without upscaling.
+  const cap = plate.printCap?.maxLongEdge200 ?? Number.POSITIVE_INFINITY;
+  const offered = siteConfig.tiers.filter((t) => t.longEdge <= cap);
+  const tiers = offered.length > 0 ? offered : siteConfig.tiers.slice(0, 1);
+  const withheld = siteConfig.tiers.length - tiers.length;
+
   return (
     <div
       className={[
@@ -79,7 +89,7 @@ export function AcquireDrawer({
           <p className="meta">Editions</p>
 
           <ul className="mt-5 border-t border-hair">
-            {siteConfig.tiers.map((tier) => {
+            {tiers.map((tier) => {
               const price = tierPrice(plate, tier.id, tier.price);
               const edition = tierEdition(plate, tier.id, tier.editionSize);
               const trim = trimFor(plate.aspect, tier.longEdge);
@@ -131,6 +141,14 @@ export function AcquireDrawer({
               );
             })}
           </ul>
+
+          {withheld > 0 && (
+            <p className="meta mt-6 leading-relaxed">
+              {plate.printCap
+                ? `Larger formats are not offered for this plate: the original capture resolves to ${cap} in on the long edge at 200 ppi, and nothing is upscaled.`
+                : "Larger formats are available on enquiry."}
+            </p>
+          )}
 
           <dl className="mt-8 space-y-3">
             <div className="flex justify-between gap-6">

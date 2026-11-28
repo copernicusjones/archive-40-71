@@ -57,7 +57,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 1,
-      "plateLabel": "PL. 01"
+      "plateLabel": "PL. 01",
+      "printCap": {
+        "maxLongEdge300": 11,
+        "maxLongEdge200": 17
+      }
     },
     {
       "slug": "fog-on-fifth-avenue",
@@ -101,7 +105,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 2,
-      "plateLabel": "PL. 02"
+      "plateLabel": "PL. 02",
+      "printCap": {
+        "maxLongEdge300": 16,
+        "maxLongEdge200": 24
+      }
     },
     {
       "slug": "last-train-home-together",
@@ -145,7 +153,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 3,
-      "plateLabel": "PL. 03"
+      "plateLabel": "PL. 03",
+      "printCap": {
+        "maxLongEdge300": 8,
+        "maxLongEdge200": 12
+      }
     },
     {
       "slug": "neon-on-wet-asphalt",
@@ -189,7 +201,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 4,
-      "plateLabel": "PL. 04"
+      "plateLabel": "PL. 04",
+      "printCap": {
+        "maxLongEdge300": 12,
+        "maxLongEdge200": 19
+      }
     },
     {
       "slug": "snow-over-the-comics-poster",
@@ -233,7 +249,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 5,
-      "plateLabel": "PL. 05"
+      "plateLabel": "PL. 05",
+      "printCap": {
+        "maxLongEdge300": 8,
+        "maxLongEdge200": 12
+      }
     },
     {
       "slug": "steam-rising-past-zara",
@@ -277,7 +297,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 6,
-      "plateLabel": "PL. 06"
+      "plateLabel": "PL. 06",
+      "printCap": {
+        "maxLongEdge300": 8,
+        "maxLongEdge200": 12
+      }
     },
     {
       "slug": "cool-story-bro-new-york",
@@ -321,7 +345,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 7,
-      "plateLabel": "PL. 07"
+      "plateLabel": "PL. 07",
+      "printCap": {
+        "maxLongEdge300": 8,
+        "maxLongEdge200": 12
+      }
     },
     {
       "slug": "fur-hood-in-the-steam",
@@ -365,7 +393,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 8,
-      "plateLabel": "PL. 08"
+      "plateLabel": "PL. 08",
+      "printCap": {
+        "maxLongEdge300": 8,
+        "maxLongEdge200": 12
+      }
     },
     {
       "slug": "eighty-sixth-and-lexington",
@@ -409,7 +441,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 9,
-      "plateLabel": "PL. 09"
+      "plateLabel": "PL. 09",
+      "printCap": {
+        "maxLongEdge300": 16,
+        "maxLongEdge200": 24
+      }
     },
     {
       "slug": "manhattan-through-the-fence",
@@ -453,7 +489,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 10,
-      "plateLabel": "PL. 10"
+      "plateLabel": "PL. 10",
+      "printCap": {
+        "maxLongEdge300": 17,
+        "maxLongEdge200": 26
+      }
     },
     {
       "slug": "floor-for-rent-below-pace",
@@ -497,7 +537,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 11,
-      "plateLabel": "PL. 11"
+      "plateLabel": "PL. 11",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 20
+      }
     },
     {
       "slug": "find-the-future-on-the-library-steps",
@@ -541,7 +585,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 12,
-      "plateLabel": "PL. 12"
+      "plateLabel": "PL. 12",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 20
+      }
     },
     {
       "slug": "through-scratched-glass",
@@ -585,7 +633,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 13,
-      "plateLabel": "PL. 13"
+      "plateLabel": "PL. 13",
+      "printCap": {
+        "maxLongEdge300": 14,
+        "maxLongEdge200": 21
+      }
     },
     {
       "slug": "white-bicycle-number-twenty",
@@ -629,7 +681,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 14,
-      "plateLabel": "PL. 14"
+      "plateLabel": "PL. 14",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 19
+      }
     },
     {
       "slug": "carousel-by-the-frozen-river",
@@ -673,13 +729,17 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 15,
-      "plateLabel": "PL. 15"
+      "plateLabel": "PL. 15",
+      "printCap": {
+        "maxLongEdge300": 27,
+        "maxLongEdge200": 41
+      }
     },
     {
       "slug": "ten-teams-and-the-mets",
       "title": "Ten Teams and the Mets",
       "series": "series-01",
-      "chapter": "Color",
+      "chapter": "Monochrome",
       "chapterLocked": false,
       "chapterSignal": {
         "meanSaturation": 0.1313,
@@ -717,7 +777,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 16,
-      "plateLabel": "PL. 16"
+      "plateLabel": "PL. 16",
+      "printCap": {
+        "maxLongEdge300": 14,
+        "maxLongEdge200": 21
+      }
     },
     {
       "slug": "gourmet-deli-at-two-am",
@@ -761,7 +825,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 17,
-      "plateLabel": "PL. 17"
+      "plateLabel": "PL. 17",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 20
+      }
     },
     {
       "slug": "no-standing-anytime",
@@ -805,7 +873,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 18,
-      "plateLabel": "PL. 18"
+      "plateLabel": "PL. 18",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 20
+      }
     },
     {
       "slug": "drinks-beneath-created-equal",
@@ -849,7 +921,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 19,
-      "plateLabel": "PL. 19"
+      "plateLabel": "PL. 19",
+      "printCap": {
+        "maxLongEdge300": 12,
+        "maxLongEdge200": 18
+      }
     },
     {
       "slug": "two-towers-through-corner-glass",
@@ -893,7 +969,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 20,
-      "plateLabel": "PL. 20"
+      "plateLabel": "PL. 20",
+      "printCap": {
+        "maxLongEdge300": 14,
+        "maxLongEdge200": 21
+      }
     },
     {
       "slug": "carousel-over-the-river-rocks",
@@ -937,7 +1017,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 21,
-      "plateLabel": "PL. 21"
+      "plateLabel": "PL. 21",
+      "printCap": {
+        "maxLongEdge300": 14,
+        "maxLongEdge200": 21
+      }
     },
     {
       "slug": "red-bowl-noodle-shop",
@@ -981,7 +1065,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 22,
-      "plateLabel": "PL. 22"
+      "plateLabel": "PL. 22",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 20
+      }
     },
     {
       "slug": "where-everyone-already-went",
@@ -1025,7 +1113,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 23,
-      "plateLabel": "PL. 23"
+      "plateLabel": "PL. 23",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 19
+      }
     },
     {
       "slug": "the-city-folding-inward",
@@ -1069,7 +1161,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 24,
-      "plateLabel": "PL. 24"
+      "plateLabel": "PL. 24",
+      "printCap": {
+        "maxLongEdge300": 12,
+        "maxLongEdge200": 19
+      }
     },
     {
       "slug": "before-we-walk-away",
@@ -1113,7 +1209,11 @@
       "tierOverrides": {},
       "sortOrder": null,
       "plateNumber": 25,
-      "plateLabel": "PL. 25"
+      "plateLabel": "PL. 25",
+      "printCap": {
+        "maxLongEdge300": 13,
+        "maxLongEdge200": 20
+      }
     }
   ]
 }

@@ -25,6 +25,8 @@ export type Plate = {
   aspect: number;
   masterWidth: number;
   masterHeight: number;
+  /** Real print ceiling for this master, in inches, at 300 and 200 ppi. Null for legacy records. */
+  printCap?: { maxLongEdge300: number; maxLongEdge200: number } | null;
   sourceFile: string;
   basePath: string;
   lqip: string;
