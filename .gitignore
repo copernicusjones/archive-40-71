@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+.env*
+!.env.example
+
+# Full-resolution print masters never enter the repo or the web bundle.
+raw_uploads/
+masters/
+
+# QA artifacts
+qa-output/
+cache/
+*.log
+.DS_Store
+Thumbs.db
