@@ -20,12 +20,12 @@ export const siteConfig = {
     "A working archive of New York seen in weather, waiting and half-light.",
     "Hand-finished archival pigment prints, released in strictly capped editions.",
   ],
-  /** Swap when the domain is registered. Drives canonical URLs and social cards. */
-  url: "https://archive4071.example",
+  /** Live once archive4071.com is registered and pointed. Drives canonical URLs and social cards. */
+  url: "https://archive4071.com",
   /** Public contact. Nothing sends mail automatically; these are inquiry links. */
   contact: {
-    email: "studio@archive4071.example",
-    tradeEmail: "trade@archive4071.example",
+    email: "studio@archive4071.com",
+    tradeEmail: "trade@archive4071.com",
     city: "New York, NY",
   },
   /** Where collection inquiries land (Stripe Payment Links stubbed per plate). */
