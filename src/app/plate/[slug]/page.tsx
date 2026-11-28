@@ -47,19 +47,28 @@ export default async function PlatePage({ params }: { params: Promise<Params> })
 
   const { prev, next } = getAdjacent(slug);
   const exif = plate.exif;
-  const large = siteConfig.tiers[siteConfig.tiers.length - 1];
+  const printCap = plate.printCap?.maxLongEdge200 ?? Number.POSITIVE_INFINITY;
+  const offered = siteConfig.tiers.filter((t) => t.longEdge <= printCap);
+  const large = offered[offered.length - 1] ?? siteConfig.tiers[0];
   const trim = trimFor(plate.aspect, large.longEdge);
 
   const provenance: Array<[string, string]> = [
     ["Chapter", plate.chapter],
     ["Location", plate.location],
     ["Year", plate.year ? String(plate.year) : "Undated"],
+    ["Plate", `${plate.plateLabel} / ${getAllPlates().length}`],
+  ];
+
+  // The full capture record stays available, but folded away: buyers of a print
+  // do not need f-stops, and the archive does not sell equipment.
+  const technical: Array<[string, string]> = [
+    ["Captured", longDate(exif?.captured ?? null) ?? "Undated"],
+    ["Body", exif?.camera ?? "—"],
+    ["Lens", exif?.lens ?? "—"],
     ["Focal length", exif?.focalLength ?? "—"],
     ["Aperture", exif?.aperture ?? "—"],
     ["Shutter", exif?.shutter ?? "—"],
     ["ISO", exif?.iso ?? "—"],
-    ["Capture", longDate(exif?.captured ?? null) ?? "—"],
-    ["Camera", exif?.camera ?? "—"],
   ];
 
   return (
@@ -106,9 +115,37 @@ export default async function PlatePage({ params }: { params: Promise<Params> })
               ))}
             </dl>
 
+            <details className="mt-8 border-t border-hair pt-6">
+              <summary className="meta cursor-pointer list-none hover:text-paper">
+                Technical record
+              </summary>
+              <dl className="mt-4">
+                {technical
+                  .filter(([, value]) => value && value !== "—")
+                  .map(([label, value]) => (
+                    <div
+                      key={label}
+                      className="flex items-baseline justify-between gap-6 border-b border-hair py-2"
+                    >
+                      <dt className="meta">{label}</dt>
+                      <dd className="text-right text-[11px] text-ash">{value}</dd>
+                    </div>
+                  ))}
+              </dl>
+            </details>
+
             <p className="meta mt-8">Largest edition</p>
             <p className="mt-2 text-[13px] leading-relaxed text-paper">
               {large.label} · trimmed {trim.label} · edition of {large.editionSize}
+              {offered.length < siteConfig.tiers.length && (
+                <>
+                  <br />
+                  <span className="text-ash">
+                    Larger formats are not offered: this capture resolves to{" "}
+                    {printCap} in on the long edge at 200 ppi.
+                  </span>
+                </>
+              )}
             </p>
           </div>
         </aside>

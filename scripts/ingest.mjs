@@ -33,6 +33,19 @@ const ROOT = path.resolve(import.meta.dirname, "..");
 const RAW_DIR = path.join(ROOT, "raw_uploads");
 const PUBLIC_IMAGES = path.join(ROOT, "public", "images");
 const PLATES_JSON = path.join(ROOT, "content", "plates.json");
+const COPY_JSON = path.join(ROOT, "content", "plate-copy.json");
+
+// Hand-written wall text lives outside the generated plate ledger so a re-ingest
+// can never erase it. Keyed by source stem.
+async function loadPlateCopy() {
+  if (!existsSync(COPY_JSON)) return {};
+  try {
+    return JSON.parse(await readFile(COPY_JSON, "utf8"));
+  } catch (err) {
+    console.error(`ingest: plate-copy.json is not valid JSON (${err.message}); captions skipped`);
+    return {};
+  }
+}
 
 const WIDTHS = [800, 1600, 2400];
 const LQIP_WIDTH = 24;
@@ -218,6 +231,7 @@ async function writeDerivatives(file, slug) {
 async function loadPlates() {
   if (!existsSync(PLATES_JSON)) return { series: [], plates: [] };
   const raw = JSON.parse(await readFile(PLATES_JSON, "utf8"));
+  const plateCopy = await loadPlateCopy();
   return { series: raw.series ?? [], plates: raw.plates ?? [] };
 }
 
@@ -317,7 +331,7 @@ async function main() {
         },
         location: existing?.location ?? "New York, NY",
         year: existing?.year ?? (exif?.captured ? Number(exif.captured.slice(0, 4)) : null),
-        caption: existing?.caption ?? "",
+        caption: plateCopy[stem]?.caption ?? existing?.caption ?? "",
         exif,
         aspect: media.aspect,
         masterWidth: media.width,
