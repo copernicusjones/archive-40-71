@@ -1,6 +1,6 @@
 {
   "$schema": "./plates.schema.md",
-  "generatedAt": "2026-11-28T16:50:53.290Z",
+  "generatedAt": "2026-11-28T19:15:49.154Z",
   "defaults": {
     "series": "series-01",
     "location": "New York, NY"
@@ -16,7 +16,7 @@
   ],
   "plates": [
     {
-      "slug": "the-first-snow",
+      "slug": "falling-outside-the-perla",
       "title": "Falling Outside the Perla",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -29,7 +29,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "33mm",
         "aperture": "f/4.5",
@@ -44,7 +44,7 @@
       "sourceStem": "the-first-snow",
       "sourceId": "8165553537",
       "masterBytes": 3685503,
-      "basePath": "/images/the-first-snow",
+      "basePath": "/images/falling-outside-the-perla",
       "lqip": "data:image/webp;base64,UklGRmYAAABXRUJQVlA4IFoAAAAQBACdASoYAA0APulep00pJSOiMAgBIB0JaQAAW5CnSSVNjzTO1ZtNYAD+8t1zrRbK5mDLXKd+ajEP6w8q5Jnwh0jXYKP+KHASpcM55ZRUKgyU2RmyKtxQAAA=",
       "widths": [
         800,
@@ -60,7 +60,7 @@
       "plateLabel": "PL. 01"
     },
     {
-      "slug": "a-strangers-destination",
+      "slug": "fog-on-fifth-avenue",
       "title": "Fog on Fifth Avenue",
       "series": "series-01",
       "chapter": "Color",
@@ -73,7 +73,7 @@
       "year": 2014,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS 7D",
+        "camera": "Canon EOS 7D",
         "lens": "17-50mm",
         "focalLength": "36mm",
         "aperture": "f/7.1",
@@ -88,7 +88,7 @@
       "sourceStem": "a-strangers-destination",
       "sourceId": "12708599984",
       "masterBytes": 7602312,
-      "basePath": "/images/a-strangers-destination",
+      "basePath": "/images/fog-on-fifth-avenue",
       "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAAAQBACdASoYAA0APulgqE0pJaOiMAgBIB0JZQC+SCFdiiofpzBxXAAIwAD+8NRzVm7Uft8UAygZgczvunsVOabijMnhybIwZd6U7uKEgvJMbu3qBRNkIf4vztxgTqMhwvZKsgSnGk72/1dioPV4kZWamHM4BAAA",
       "widths": [
         800,
@@ -104,7 +104,7 @@
       "plateLabel": "PL. 02"
     },
     {
-      "slug": "human",
+      "slug": "last-train-home-together",
       "title": "Last Train Home Together",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -117,7 +117,7 @@
       "year": 2013,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/2.2",
@@ -132,7 +132,7 @@
       "sourceStem": "human",
       "sourceId": "8658190071",
       "masterBytes": 2015529,
-      "basePath": "/images/human",
+      "basePath": "/images/last-train-home-together",
       "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAADwAwCdASoYABAAPuleqE0pJSOiMAgBIB0JaQAARJIRUEt92wEs+lOAAP6rDylEi+7Xgnv7lArm44pTwGmj0QxOYMMInRcVUijw9IBM0rbITCpjhnpXbZI5Om93iTSNNZXtRRzrD+ZUcgmczyxBrv5kzsozSW5HGSVtJzG/+xeRHXSiXN4voIwz0lmAAA==",
       "widths": [
         800,
@@ -148,7 +148,7 @@
       "plateLabel": "PL. 03"
     },
     {
-      "slug": "cab-on-a-rainy-day",
+      "slug": "neon-on-wet-asphalt",
       "title": "Neon on Wet Asphalt",
       "series": "series-01",
       "chapter": "Color",
@@ -161,7 +161,7 @@
       "year": 2013,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/4",
@@ -176,7 +176,7 @@
       "sourceStem": "cab-on-a-rainy-day",
       "sourceId": "8736093618",
       "masterBytes": 7292818,
-      "basePath": "/images/cab-on-a-rainy-day",
+      "basePath": "/images/neon-on-wet-asphalt",
       "lqip": "data:image/webp;base64,UklGRrwAAABXRUJQVlA4ILAAAACQBACdASoYAA8APulgqE0pJaOiMAgBIB0JYgC06dwLgxZ16uaGMA3+KwCGagAA/oOOQFB0XqklTzXhco1ne8Gf2RKFFlSjSktawUImcDzgM8Rnewh87UR9bTVLS3BwutKWGEq+fqzGUT9udkuVd48/mOR5JA6iyyct2LAC/d3wASvEMcJMwm2O183nfwVmHPRV2P0JmqqS18tcXWQyJuVRO/p9uZVJ/Ss+6rUTg6kAAA==",
       "widths": [
         800,
@@ -192,7 +192,7 @@
       "plateLabel": "PL. 04"
     },
     {
-      "slug": "snowy-day-in-brooklyn",
+      "slug": "snow-over-the-comics-poster",
       "title": "Snow Over the Comics Poster",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -205,7 +205,7 @@
       "year": 2013,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "55mm",
         "aperture": "f/5.6",
@@ -220,7 +220,7 @@
       "sourceStem": "snowy-day-in-brooklyn",
       "sourceId": "8551423571",
       "masterBytes": 1906921,
-      "basePath": "/images/snowy-day-in-brooklyn",
+      "basePath": "/images/snow-over-the-comics-poster",
       "lqip": "data:image/webp;base64,UklGRpIAAABXRUJQVlA4IIYAAAAQBACdASoYAA8APuleqE0pJSOiMAgBIB0JaQAAVNP4CaqVgTJLAXtTugD6hckXNVw/lN0+/B3PrhMMiecSvElgF92/0trv+jO+YCzpS1g6KdUWNj/ZtXWe6IljqSGaQrhFtXOIVM00EQwep2oWeDmWQx2buBDtk6yrcIoHC2lu9OblVAAAAA==",
       "widths": [
         800,
@@ -236,7 +236,7 @@
       "plateLabel": "PL. 05"
     },
     {
-      "slug": "a-time-of-confidence",
+      "slug": "steam-rising-past-zara",
       "title": "Steam Rising Past Zara",
       "series": "series-01",
       "chapter": "Color",
@@ -249,7 +249,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/2.2",
@@ -264,7 +264,7 @@
       "sourceStem": "a-time-of-confidence",
       "sourceId": "8271282634",
       "masterBytes": 2175449,
-      "basePath": "/images/a-time-of-confidence",
+      "basePath": "/images/steam-rising-past-zara",
       "lqip": "data:image/webp;base64,UklGRm4AAABXRUJQVlA4IGIAAACwAwCdASoYAA4ALq10ul0jKSkpCQCsSgC/ODhfpuk5h+7h1P/XjAD+8rSS9rnwOTL5gq3JphrkhmgfFUse//W7yJkl0iHglrhgEBQTnoFtRe6B9aPjC8XhZDETdS072oYAAA==",
       "widths": [
         800,
@@ -280,7 +280,7 @@
       "plateLabel": "PL. 06"
     },
     {
-      "slug": "scene",
+      "slug": "cool-story-bro-new-york",
       "title": "Cool Story Bro, New York",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -293,7 +293,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/8",
@@ -308,7 +308,7 @@
       "sourceStem": "scene",
       "sourceId": "8295187667",
       "masterBytes": 1929824,
-      "basePath": "/images/scene",
+      "basePath": "/images/cool-story-bro-new-york",
       "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAAAQBACdASoYAA8APuleqE0pJSOiMAgBIB0JaQAIEC6aGdhoVhx5B7IhYAD98GPB92Briqt3IyJ57JQ9vnKzPFQmYkxUXu2QMz53X9RNIysNBxaYARUz//kFUqm5LUcGHHrkLo85fAyNb+YcCRKBQwHhIiFdK1LcAVt3KgDvd4L9jYSbX/sJ6zS/lAAAAA==",
       "widths": [
         800,
@@ -324,7 +324,7 @@
       "plateLabel": "PL. 07"
     },
     {
-      "slug": "still",
+      "slug": "fur-hood-in-the-steam",
       "title": "Fur Hood in the Steam",
       "series": "series-01",
       "chapter": "Color",
@@ -337,7 +337,7 @@
       "year": 2013,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/2.2",
@@ -352,7 +352,7 @@
       "sourceStem": "still",
       "sourceId": "8579673748",
       "masterBytes": 2246759,
-      "basePath": "/images/still",
+      "basePath": "/images/fur-hood-in-the-steam",
       "lqip": "data:image/webp;base64,UklGRn4AAABXRUJQVlA4IHIAAADwAwCdASoYAA8APulep00pJSOiMAgBIB0JQBfJBCogH6Qswisn31MAAP7i9cqVVxQpErnMOK4qdoO/e5/eZ6UEqN54klUvDH/QiUizxwkat55b1Dz0J0JfU9QJ31jyAANASCzesD+35LCMu7+MywGgAAA=",
       "widths": [
         800,
@@ -368,7 +368,7 @@
       "plateLabel": "PL. 08"
     },
     {
-      "slug": "winters-wonder",
+      "slug": "eighty-sixth-and-lexington",
       "title": "Eighty Sixth and Lexington",
       "series": "series-01",
       "chapter": "Color",
@@ -381,7 +381,7 @@
       "year": 2014,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS 7D",
+        "camera": "Canon EOS 7D",
         "lens": "17-50mm",
         "focalLength": "32mm",
         "aperture": "f/2.8",
@@ -396,7 +396,7 @@
       "sourceStem": "winters-wonder",
       "sourceId": "12353014864",
       "masterBytes": 10306119,
-      "basePath": "/images/winters-wonder",
+      "basePath": "/images/eighty-sixth-and-lexington",
       "lqip": "data:image/webp;base64,UklGRpgAAABXRUJQVlA4IIwAAABwBACdASoYAA8APulgqE0pJaOiMAgBIB0JZQAAVU0nHdfRp6uujXgEjfvG0AD+2p1BVzFMNYr2/W6wBU8NFYdwZhtTunelL2rkO7cBL48Ov9NsF9nqp3Tuwmac9LhLrp/qicB/omFOvNQqpBn1BMfNnMaZ+42rRhU7muVT/Y2LmD6EeTnh01KmtqEAAA==",
       "widths": [
         800,
@@ -412,7 +412,7 @@
       "plateLabel": "PL. 09"
     },
     {
-      "slug": "26312789267",
+      "slug": "manhattan-through-the-fence",
       "title": "Manhattan Through the Fence",
       "series": "series-01",
       "chapter": "Color",
@@ -425,7 +425,7 @@
       "year": 2018,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS 6D",
+        "camera": "Canon EOS 6D",
         "lens": "35mm",
         "focalLength": "35mm",
         "aperture": "f/1.8",
@@ -440,7 +440,7 @@
       "sourceStem": "26312789267",
       "sourceId": "26312789267",
       "masterBytes": 6074228,
-      "basePath": "/images/26312789267",
+      "basePath": "/images/manhattan-through-the-fence",
       "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAADQAwCdASoYABAAPulgqE0pJaOiMAgBIB0JZwAAW9bVpqpQfwJdb0AA/tah70zGUSOJNkOo/u81utcFYKEyQY73Ndhinw5OftdIoFkAFc03Vamk5MEquXIRn406P/wea38d34Tv16cRu9dThErhfEJORkWvncaX6H+XQPufLVLfb7qTb7w6/FLsopBZcCXHl68BcSOR9i5AAA==",
       "widths": [
         800,
@@ -456,7 +456,7 @@
       "plateLabel": "PL. 10"
     },
     {
-      "slug": "7122138553",
+      "slug": "floor-for-rent-below-pace",
       "title": "Floor for Rent, Below Pace",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -469,7 +469,7 @@
       "year": 2011,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "18mm",
         "aperture": "f/3.5",
@@ -484,7 +484,7 @@
       "sourceStem": "7122138553",
       "sourceId": "7122138553",
       "masterBytes": 6697764,
-      "basePath": "/images/7122138553",
+      "basePath": "/images/floor-for-rent-below-pace",
       "lqip": "data:image/webp;base64,UklGRqQAAABXRUJQVlA4IJgAAABQBACdASoYAA4APuleqE0pJSOiMAgBIB0JaQAOcC0RV2/4RhxKPnfnYkNQAPxnbe8WkekXNjWMjDYU6ZQOhFlJilTeSFatslJnQAyd4VFu6a7Nw6axoGJ90YOJHhvslv3s6u0vrWxelkAQABehpBpxdZyVP13KyLRFM3COfjnFAATU4uyfbjuDeRPPns3g+X+GWQ7ZpXQAAA==",
       "widths": [
         800,
@@ -500,7 +500,7 @@
       "plateLabel": "PL. 11"
     },
     {
-      "slug": "7227346184",
+      "slug": "find-the-future-on-the-library-steps",
       "title": "Find the Future on the Library Steps",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -513,7 +513,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "18mm",
         "aperture": "f/7.1",
@@ -528,7 +528,7 @@
       "sourceStem": "7227346184",
       "sourceId": "7227346184",
       "masterBytes": 6032080,
-      "basePath": "/images/7227346184",
+      "basePath": "/images/find-the-future-on-the-library-steps",
       "lqip": "data:image/webp;base64,UklGRqoAAABXRUJQVlA4IJ4AAAAwBACdASoYAA8APulep00pJSOiMAgBIB0JaQAFEB73jLSSrM9yLV29L3AA/qiGAOHS3tl3C51ay0lIll3Fpg1UAq/ejyFasudD4yevWTIRujQbnSgWoSWddHMAUMRAwqVLNM3x0h3FDQQE5aDNfkH0zd28eCFSyBJ+A9cqpdhb7B/9ROSVPYwtNrgoPQdbKaw81w943lfjv0sYE4oAAA==",
       "widths": [
         800,
@@ -544,7 +544,7 @@
       "plateLabel": "PL. 12"
     },
     {
-      "slug": "7344013548",
+      "slug": "through-scratched-glass",
       "title": "Through Scratched Glass",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -557,7 +557,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": null,
         "focalLength": "50mm",
         "aperture": "f/2.2",
@@ -572,7 +572,7 @@
       "sourceStem": "7344013548",
       "sourceId": "7344013548",
       "masterBytes": 8778698,
-      "basePath": "/images/7344013548",
+      "basePath": "/images/through-scratched-glass",
       "lqip": "data:image/webp;base64,UklGRoIAAABXRUJQVlA4IHYAAACQAwCdASoYABAAPulgqU2pJaQiMAgBIB0JaQAAQPt851P5P3PAAP7xgCH7KMrfpH+sGJxj7J9N0P9Yz7ulhAIZeRXNjQPRmYjLjodd33cdZnAV9spSeDP6+GyqURuc+b09LrVvbiHsy8VaKsfIzthzv41AOAAA",
       "widths": [
         800,
@@ -588,7 +588,7 @@
       "plateLabel": "PL. 13"
     },
     {
-      "slug": "7398502130",
+      "slug": "white-bicycle-number-twenty",
       "title": "White Bicycle, Number Twenty",
       "series": "series-01",
       "chapter": "Color",
@@ -601,7 +601,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "18mm",
         "aperture": "f/3.5",
@@ -616,7 +616,7 @@
       "sourceStem": "7398502130",
       "sourceId": "7398502130",
       "masterBytes": 8109394,
-      "basePath": "/images/7398502130",
+      "basePath": "/images/white-bicycle-number-twenty",
       "lqip": "data:image/webp;base64,UklGRqgAAABXRUJQVlA4IJwAAACwBACdASoYAA8APulgqE0pJaOiMAgBIB0JZAC7MoRwFf/gMUfIDPuq12gdBzrIAP7r/OLvN+0WYYAB0egOrkRYZXiYBj1cQFIZN533YItKGSh46GKOqIzKCnl6bD/5Q0ulrupmgBvdy4671/Z4XnNvwJ4qlcrqA1SVBgHkiClJTjEDLhwwhzJIFYpkUpQj+bRH30h9wjMmpiphwAA=",
       "widths": [
         800,
@@ -632,7 +632,7 @@
       "plateLabel": "PL. 14"
     },
     {
-      "slug": "beauty",
+      "slug": "carousel-by-the-frozen-river",
       "title": "Carousel by the Frozen River",
       "series": "series-01",
       "chapter": "Color",
@@ -645,7 +645,7 @@
       "year": 2013,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/13",
@@ -660,7 +660,7 @@
       "sourceStem": "beauty",
       "sourceId": "8449062683",
       "masterBytes": 11033898,
-      "basePath": "/images/beauty",
+      "basePath": "/images/carousel-by-the-frozen-river",
       "lqip": "data:image/webp;base64,UklGRlwAAABXRUJQVlA4IFAAAACwAwCdASoYAAgAPulgqE0pJaQiMAgBIB0JZQC7ACDaKPBK/mGygAD+7qSV6KTTxfRJuzE4Xl/JjVkCSXw6q6YW88+A8UbJvQqpX95pV32AAA==",
       "widths": [
         800,
@@ -676,7 +676,7 @@
       "plateLabel": "PL. 15"
     },
     {
-      "slug": "c-train",
+      "slug": "ten-teams-and-the-mets",
       "title": "Ten Teams and the Mets",
       "series": "series-01",
       "chapter": "Color",
@@ -689,7 +689,7 @@
       "year": 2011,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": null,
         "focalLength": "18mm",
         "aperture": "f/3.5",
@@ -704,7 +704,7 @@
       "sourceStem": "c-train",
       "sourceId": "5891819471",
       "masterBytes": 16287094,
-      "basePath": "/images/c-train",
+      "basePath": "/images/ten-teams-and-the-mets",
       "lqip": "data:image/webp;base64,UklGRsYAAABXRUJQVlA4ILoAAAAQBACdASoYABAAPuleqE0pJSOiMAgBIB0JZwDImYuQfMK4TZHXNgxqtAD75LcE7q4XzoC16+Put9trR924xEl8Sr5f7rCt4I1gXthtvCJ6AUhpT147AhncXFfXFgmG0DhtMexXb9SNV6eeA6woHi19s+V8mRo/bJkNaBWpv85zX4/9v+r+abziASo0IYA7UcrkGijY16PG9tJ2xU0c+709ozBmjFnOzZWGHxGsCDMNIa+W4Z8R1dQAAAA=",
       "widths": [
         800,
@@ -720,7 +720,7 @@
       "plateLabel": "PL. 16"
     },
     {
-      "slug": "city-of-darkness",
+      "slug": "gourmet-deli-at-two-am",
       "title": "Gourmet Deli at Two A.M.",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -748,7 +748,7 @@
       "sourceStem": "city-of-darkness",
       "sourceId": "8151485321",
       "masterBytes": 4403243,
-      "basePath": "/images/city-of-darkness",
+      "basePath": "/images/gourmet-deli-at-two-am",
       "lqip": "data:image/webp;base64,UklGRlAAAABXRUJQVlA4IEQAAACwAwCdASoYAA4APuliq04pJaQiMAgBIB0JaQAAW+uMalMfTSiAAAD+8LwqWdLDdEFHE2hH75SR9BImqcleemPQkFI4AA==",
       "widths": [
         800,
@@ -764,7 +764,7 @@
       "plateLabel": "PL. 17"
     },
     {
-      "slug": "civilian",
+      "slug": "no-standing-anytime",
       "title": "No Standing Anytime",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -777,7 +777,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/2",
@@ -792,7 +792,7 @@
       "sourceStem": "civilian",
       "sourceId": "7692626610",
       "masterBytes": 6816920,
-      "basePath": "/images/civilian",
+      "basePath": "/images/no-standing-anytime",
       "lqip": "data:image/webp;base64,UklGRowAAABXRUJQVlA4IIAAAACQAwCdASoYAA0APuleqE0pJSQiMAgBIB0JaQAAQzZnWPZfGpJEAP7eHJBUw24zi1RrkIGCwhHlpqpyigjA6Scn/4X9nXWi9AJc9TAF8ZMWmOpazdvDz//WvZuGqkXqsoILB2bOAaw+6xFlFj4KM0ySjUaem3fKKdVlTrLfwAAAAA==",
       "widths": [
         800,
@@ -808,7 +808,7 @@
       "plateLabel": "PL. 18"
     },
     {
-      "slug": "coexist",
+      "slug": "drinks-beneath-created-equal",
       "title": "Drinks Beneath Created Equal",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -821,7 +821,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "48mm",
         "aperture": "f/5.6",
@@ -836,7 +836,7 @@
       "sourceStem": "coexist",
       "sourceId": "7730613200",
       "masterBytes": 5517199,
-      "basePath": "/images/coexist",
+      "basePath": "/images/drinks-beneath-created-equal",
       "lqip": "data:image/webp;base64,UklGRooAAABXRUJQVlA4IH4AAACwAwCdASoYAA8APulgqE0pJaOiMAgBIB0JaQAALeGYv53ZC5dDAAD+wkWX5RsVvoZn1No7+M1UbZ4zO6NrDNSUKIp52mrG99NfRl+j1n/n4fOzXRpxl9FJ/DeWVPnvNHq3XPyq/CstMv8f5ZN97j8lk2sv5GxzVERdX/7gAAA=",
       "widths": [
         800,
@@ -852,7 +852,7 @@
       "plateLabel": "PL. 19"
     },
     {
-      "slug": "efflictim",
+      "slug": "two-towers-through-corner-glass",
       "title": "Two Towers Through Corner Glass",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -880,7 +880,7 @@
       "sourceStem": "efflictim",
       "sourceId": "8151747014",
       "masterBytes": 8905360,
-      "basePath": "/images/efflictim",
+      "basePath": "/images/two-towers-through-corner-glass",
       "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYABAAPuleqE0pJSQiMAgBIB0JaQAAS/feDc/2B310io5iAAD5MMZnoNZhDFJJVqBm9YIKkRDDOWJtZxcKS+SZ0bmvMaYlUQQ56ZM9+obNn2TWEGb5z+SqeTBDvMit9x67/V1MZQwQN0JccGg0vjFraKAAAA==",
       "widths": [
         800,
@@ -896,7 +896,7 @@
       "plateLabel": "PL. 20"
     },
     {
-      "slug": "if-you-can-see-through-it-all",
+      "slug": "carousel-over-the-river-rocks",
       "title": "Carousel Over the River Rocks",
       "series": "series-01",
       "chapter": "Color",
@@ -909,7 +909,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/1.8",
@@ -924,7 +924,7 @@
       "sourceStem": "if-you-can-see-through-it-all",
       "sourceId": "7178637459",
       "masterBytes": 5895495,
-      "basePath": "/images/if-you-can-see-through-it-all",
+      "basePath": "/images/carousel-over-the-river-rocks",
       "lqip": "data:image/webp;base64,UklGRqIAAABXRUJQVlA4IJYAAADwAwCdASoYABAAPulgqE0pJaOiMAgBIB0JYwC06BedZc53lyIan7gAAP7ofQKg/VsnuwW5uvXVufPOlh04nuodwBuyku4LoDDY25TeDYZu2o7m6EUCvh0FXQzmd3Af3EtbMGnBNR1w5MR5Rz1A1S1rwmYiCfwxivBncOHdGJLlEzHbbbONmRFtEsVIug/deapcs+wAAAA=",
       "widths": [
         800,
@@ -940,7 +940,7 @@
       "plateLabel": "PL. 21"
     },
     {
-      "slug": "queens-chinatown",
+      "slug": "red-bowl-noodle-shop",
       "title": "Red Bowl Noodle Shop",
       "series": "series-01",
       "chapter": "Color",
@@ -953,7 +953,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "28mm",
         "aperture": "f/7.1",
@@ -968,7 +968,7 @@
       "sourceStem": "queens-chinatown",
       "sourceId": "7321922500",
       "masterBytes": 3908993,
-      "basePath": "/images/queens-chinatown",
+      "basePath": "/images/red-bowl-noodle-shop",
       "lqip": "data:image/webp;base64,UklGRoYAAABXRUJQVlA4IHoAAAAQBACdASoYAA4APulgqE0pJaOiMAgBIB0JQBdgBEBVia+qiAHrjdOLKAD+9CX3SmHQD4q3uaewqLaR7Vz1M/hHf7sQHqRnCGQHcUVLPy1goALpZ44TFA6MmAR1Fz33h96sa2NnFAnAPY9k5i89jX6RQwh0SifHj2pQAA==",
       "widths": [
         800,
@@ -984,7 +984,7 @@
       "plateLabel": "PL. 22"
     },
     {
-      "slug": "theres-lonely-people-in-the-city-that-no-one-seems",
+      "slug": "where-everyone-already-went",
       "title": "Where Everyone Already Went",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -997,7 +997,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF-S18-55mm f/3.5-5.6 IS",
         "focalLength": "18mm",
         "aperture": "f/3.5",
@@ -1012,7 +1012,7 @@
       "sourceStem": "theres-lonely-people-in-the-city-that-no-one-seems",
       "sourceId": "7373228460",
       "masterBytes": 6108381,
-      "basePath": "/images/theres-lonely-people-in-the-city-that-no-one-seems",
+      "basePath": "/images/where-everyone-already-went",
       "lqip": "data:image/webp;base64,UklGRmgAAABXRUJQVlA4IFwAAACwAwCdASoYAAwAPulgqE2pJaQiMAgBIB0JaQAAUVD5uw62kymTcAD+ud5QtgL5jr98YWN19bglRYIlmQxr8nVOfdu98XR6iD1nufA1ID7VMGBujHe2PsKxtoAAAA==",
       "widths": [
         800,
@@ -1028,7 +1028,7 @@
       "plateLabel": "PL. 23"
     },
     {
-      "slug": "uncertainty",
+      "slug": "the-city-folding-inward",
       "title": "The City Folding Inward",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -1041,7 +1041,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/2",
@@ -1056,7 +1056,7 @@
       "sourceStem": "uncertainty",
       "sourceId": "7685415824",
       "masterBytes": 5177150,
-      "basePath": "/images/uncertainty",
+      "basePath": "/images/the-city-folding-inward",
       "lqip": "data:image/webp;base64,UklGRqYAAABXRUJQVlA4IJoAAABwBACdASoYABAAPulep00pJSOiMAgBIB0JaQAFEALx/TPUKVD3yqgLTCgHsAD+7NlozNR2kHZjZEtbMN6A0vD5t7FMkEYFoEhln1r1m1XmBsDri4DQ2z0OuVRy7guVOkrH/a6RyjuY6pzgzsJ2xqmeGhuvkfHOsVWbvDK/YKXIIlnx0V5x+caJ5LiK4nS+fXdThJax9Xg2cQAA",
       "widths": [
         800,
@@ -1072,7 +1072,7 @@
       "plateLabel": "PL. 24"
     },
     {
-      "slug": "we-visit-a-life-we-both-left-behind",
+      "slug": "before-we-walk-away",
       "title": "Before We Walk Away",
       "series": "series-01",
       "chapter": "Monochrome",
@@ -1085,7 +1085,7 @@
       "year": 2012,
       "caption": "",
       "exif": {
-        "camera": "Canon Canon EOS DIGITAL REBEL XSi",
+        "camera": "Canon EOS DIGITAL REBEL XSi",
         "lens": "EF50mm f/1.8 II",
         "focalLength": "50mm",
         "aperture": "f/1.8",
@@ -1100,7 +1100,7 @@
       "sourceStem": "we-visit-a-life-we-both-left-behind",
       "sourceId": "7997235633",
       "masterBytes": 3346144,
-      "basePath": "/images/we-visit-a-life-we-both-left-behind",
+      "basePath": "/images/before-we-walk-away",
       "lqip": "data:image/webp;base64,UklGRlgAAABXRUJQVlA4IEwAAABwAwCdASoYAA4APulgqE2pJaQiMAgBIB0JaQAAW+i2bNRngAAA/vDTYltX+Ytv6fdfkuCn6QMvXbMCpZiHd4UhDLH1H/yiuHawAAAA",
       "widths": [
         800,

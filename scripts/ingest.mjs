@@ -27,6 +27,7 @@ import { existsSync } from "node:fs";
 import path from "node:path";
 import sharp from "sharp";
 import exifr from "exifr";
+import { SLUG_OVERRIDES } from "./plate-meta.mjs";
 
 const ROOT = path.resolve(import.meta.dirname, "..");
 const RAW_DIR = path.join(ROOT, "raw_uploads");
@@ -131,12 +132,21 @@ async function detectChapter(file) {
   };
 }
 
+/** "Canon" + "Canon EOS DIGITAL REBEL XSi" should read as one make, not two. */
+function cameraString(make, model) {
+  const m = String(make ?? "").trim();
+  const mod = String(model ?? "").trim();
+  if (!m) return mod || null;
+  if (!mod) return m;
+  return mod.toLowerCase().startsWith(m.toLowerCase()) ? mod : `${m} ${mod}`;
+}
+
 function cleanExif(raw) {
   if (!raw) return null;
   const pick = (v) => (v === undefined || v === null || v === "" ? null : v);
   const focal = pick(raw.FocalLength);
   const out = {
-    camera: [raw.Make, raw.Model].filter(Boolean).join(" ").trim() || null,
+    camera: cameraString(raw.Make, raw.Model),
     lens: pick(raw.LensModel ?? raw.Lens),
     focalLength: focal ? `${Math.round(Number(focal))}mm` : null,
     aperture: pick(raw.FNumber) ? `f/${Number(raw.FNumber).toFixed(1).replace(/\.0$/, "")}` : null,
@@ -236,15 +246,15 @@ async function main() {
   }
 
   const store = await loadPlates();
-  const bySlug = new Map(store.plates.map((p) => [p.slug, p]));
+  const bySource = new Map(store.plates.map((p) => [p.sourceStem ?? p.slug, p]));
   const report = { added: [], refreshed: [], skipped: [], errors: [] };
 
   for (const filename of files) {
     const full = path.join(RAW_DIR, filename);
     try {
       const { stem, id } = splitFilename(filename);
-      const slug = slugify(stem);
-      const existing = bySlug.get(slug);
+      const existing = bySource.get(stem);
+      const slug = existing?.slug ?? SLUG_OVERRIDES[stem] ?? slugify(stem);
       const details = await stat(full);
 
       if (existing && !FORCE) {
@@ -306,14 +316,14 @@ async function main() {
         basePath: media.basePath,
         lqip: media.lqip,
         widths: WIDTHS,
-        hero: existing?.hero ?? slug === "the-first-snow",
+        hero: existing?.hero ?? stem === "the-first-snow",
         visible: existing?.visible ?? true,
         soldOutTiers: existing?.soldOutTiers ?? [],
         tierOverrides: existing?.tierOverrides ?? {},
         sortOrder: existing?.sortOrder ?? null,
       };
 
-      bySlug.set(slug, entry);
+      bySource.set(stem, entry);
     } catch (err) {
       report.errors.push({ file: filename, error: String(err?.message ?? err) });
     }
@@ -324,7 +334,7 @@ async function main() {
     return;
   }
 
-  const plates = orderPlates([...bySlug.values()]);
+  const plates = orderPlates([...bySource.values()]);
 
   const series = [
     {
