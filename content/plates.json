@@ -17,7 +17,7 @@
   "plates": [
     {
       "slug": "the-first-snow",
-      "title": "The First Snow",
+      "title": "Falling Outside the Perla",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -61,7 +61,7 @@
     },
     {
       "slug": "a-strangers-destination",
-      "title": "A Strangers Destination",
+      "title": "Fog on Fifth Avenue",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -105,7 +105,7 @@
     },
     {
       "slug": "human",
-      "title": "Human",
+      "title": "Last Train Home Together",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -149,7 +149,7 @@
     },
     {
       "slug": "cab-on-a-rainy-day",
-      "title": "Cab on a Rainy Day",
+      "title": "Neon on Wet Asphalt",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -193,7 +193,7 @@
     },
     {
       "slug": "snowy-day-in-brooklyn",
-      "title": "Snowy Day in Brooklyn",
+      "title": "Snow Over the Comics Poster",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -237,7 +237,7 @@
     },
     {
       "slug": "a-time-of-confidence",
-      "title": "A Time of Confidence",
+      "title": "Steam Rising Past Zara",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -281,7 +281,7 @@
     },
     {
       "slug": "scene",
-      "title": "Scene",
+      "title": "Cool Story Bro, New York",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -325,7 +325,7 @@
     },
     {
       "slug": "still",
-      "title": "Still",
+      "title": "Fur Hood in the Steam",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -369,7 +369,7 @@
     },
     {
       "slug": "winters-wonder",
-      "title": "Winters Wonder",
+      "title": "Eighty Sixth and Lexington",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -413,7 +413,7 @@
     },
     {
       "slug": "26312789267",
-      "title": "Untitled, New York",
+      "title": "Manhattan Through the Fence",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -457,7 +457,7 @@
     },
     {
       "slug": "7122138553",
-      "title": "Untitled, New York",
+      "title": "Floor for Rent, Below Pace",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -501,7 +501,7 @@
     },
     {
       "slug": "7227346184",
-      "title": "Untitled, New York",
+      "title": "Find the Future on the Library Steps",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -545,7 +545,7 @@
     },
     {
       "slug": "7344013548",
-      "title": "Untitled, New York",
+      "title": "Through Scratched Glass",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -589,7 +589,7 @@
     },
     {
       "slug": "7398502130",
-      "title": "Untitled, New York",
+      "title": "White Bicycle, Number Twenty",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -633,7 +633,7 @@
     },
     {
       "slug": "beauty",
-      "title": "Beauty",
+      "title": "Carousel by the Frozen River",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -677,7 +677,7 @@
     },
     {
       "slug": "c-train",
-      "title": "C Train",
+      "title": "Ten Teams and the Mets",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -721,7 +721,7 @@
     },
     {
       "slug": "city-of-darkness",
-      "title": "City of Darkness",
+      "title": "Gourmet Deli at Two A.M.",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -765,7 +765,7 @@
     },
     {
       "slug": "civilian",
-      "title": "Civilian",
+      "title": "No Standing Anytime",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -809,7 +809,7 @@
     },
     {
       "slug": "coexist",
-      "title": "Coexist",
+      "title": "Drinks Beneath Created Equal",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -853,7 +853,7 @@
     },
     {
       "slug": "efflictim",
-      "title": "Efflictim",
+      "title": "Two Towers Through Corner Glass",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -897,7 +897,7 @@
     },
     {
       "slug": "if-you-can-see-through-it-all",
-      "title": "If You Can See Through It All",
+      "title": "Carousel Over the River Rocks",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -941,7 +941,7 @@
     },
     {
       "slug": "queens-chinatown",
-      "title": "Queens Chinatown",
+      "title": "Red Bowl Noodle Shop",
       "series": "series-01",
       "chapter": "Color",
       "chapterLocked": false,
@@ -985,7 +985,7 @@
     },
     {
       "slug": "theres-lonely-people-in-the-city-that-no-one-seems",
-      "title": "Theres Lonely People in the City That No One Seems",
+      "title": "Where Everyone Already Went",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -1029,7 +1029,7 @@
     },
     {
       "slug": "uncertainty",
-      "title": "Uncertainty",
+      "title": "The City Folding Inward",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
@@ -1073,7 +1073,7 @@
     },
     {
       "slug": "we-visit-a-life-we-both-left-behind",
-      "title": "We Visit a Life We Both Left Behind",
+      "title": "Before We Walk Away",
       "series": "series-01",
       "chapter": "Monochrome",
       "chapterLocked": false,
