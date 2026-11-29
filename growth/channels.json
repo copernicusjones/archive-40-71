@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "project": "ARCHIVE 40.71",
+    "purpose": "Editorial distribution pipeline — one entry per real outlet, with the ACTUAL submission route.",
+    "rules": [
+      "No entry is contacted until status=verified: route and contact confirmed by an actual page fetch.",
+      "Every pitch is written for that outlet only. No mass sends, no invented narratives.",
+      "Fees and rights terms recorded before submitting. If a fee or exclusive rights grab appears, status=rejected with the reason.",
+      "verified_by/verified_at are set only from a real fetch (growth/fetch.py) whose output is in growth/evidence/."
+    ],
+    "statuses": ["seed", "needs-verify", "verified", "submitted", "accepted", "rejected", "responded", "dormant"],
+    "categories": [
+      "photography", "architecture", "urban-history", "new-york-culture", "nostalgia",
+      "travel", "interior-design", "independent-magazine", "newsletter", "podcast",
+      "cultural-org", "backlink-referral", "open-call", "awards"
+    ]
+  },
+  "channels": [
+    {
+      "id": "lenscratch",
+      "name": "Lenscratch",
+      "category": "photography",
+      "url": "https://lenscratch.com/",
+      "route": "email",
+      "route_url": "https://lenscratch.com/contact/",
+      "contact": "lenscratch2@gmail.com",
+      "reaches": "daily photo-blog audience; strong for single-image and series features",
+      "cost": 0,
+      "pitches_approved": [1],
+      "status": "verified",
+      "verified_by": "growth/fetch.py batch cache/urls2.txt",
+      "verified_at": "2026-11-29T03:44:00-05:00",
+      "notes": "Submission pages exist at /submit/ and /submit-project/. Contact email confirmed on /contact/. Send from the studio address; Dynadot free plan is POP3-only so send via webmail."
+    },
+    {
+      "id": "booooooom",
+      "name": "Booooooom",
+      "category": "photography",
+      "url": "https://www.booooooom.com/",
+      "route": "form",
+      "route_url": "https://www.booooooom.com/submit-your-work-to-booooooom-art-photo-blog/",
+      "contact": "",
+      "reaches": "very large design/art audience; also runs paid juried awards",
+      "cost": 0,
+      "pitches_approved": [5],
+      "status": "verified",
+      "verified_by": "growth/fetch.py batch cache/urls2.txt",
+      "verified_at": "2026-11-29T03:44:00-05:00",
+      "notes": "/submit/ serves an image, not a form — the real route is the long-form submit page. Their 2026 Photo Awards is a separate paid open call; do not enter without a fee decision."
+    },
+    {
+      "id": "fraction-magazine", "name": "Fraction Magazine", "category": "photography",
+      "url": "https://www.fractionmagazine.com/", "route": "email", "route_url": "",
+      "contact": "", "reaches": "long-running online photo magazine, monthly issue features",
+      "cost": 0, "status": "needs-verify",
+      "notes": "Historically accepts emailed submissions. Confirm the current address on their site before sending."
+    },
+    {
+      "id": "aperture-foundation", "name": "Aperture", "category": "photography",
+      "url": "https://aperture.org/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "institutional photo audience", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "museemagazine", "name": "Musée Magazine", "category": "photography",
+      "url": "https://museemagazine.com/", "route": "email", "route_url": "", "contact": "",
+      "reaches": "fine-art photography", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "humans-of-new-york", "name": "Humans of New York", "category": "new-york-culture",
+      "url": "https://www.humansofnewyork.com/", "route": "none", "route_url": "", "contact": "",
+      "reaches": "huge NYC-nostalgia audience", "cost": 0, "status": "dormant",
+      "notes": "Closed to outside submissions. Listed so nobody re-adds it as a 'new discovery'."
+    },
+    {
+      "id": "gothamist", "name": "Gothamist", "category": "new-york-culture",
+      "url": "https://gothamist.com/", "route": "editorial-pitch", "route_url": "https://gothamist.com/contact", "contact": "",
+      "reaches": "NYC local news, strong photo desk", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "curbed-ny", "name": "Curbed New York", "category": "architecture",
+      "url": "https://ny.curbed.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "architecture + real estate, runs historic/neighborhood photo features", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "hyperallergic", "name": "Hyperallergic", "category": "cultural-org",
+      "url": "https://hyperallergic.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "art world, publishes photo essays", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "untapped-cities", "name": "Untapped New York", "category": "urban-history",
+      "url": "https://untappedcities.com/", "route": "editorial-pitch", "route_url": "https://untappedcities.com/contact/", "contact": "",
+      "reaches": "NYC history + hidden places, exactly the 2012-2013 street-photo register", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "brownstoner", "name": "Brownstoner", "category": "architecture",
+      "url": "https://www.brownstoner.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "Brooklyn architecture + neighborhood history", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "village-preservation", "name": "Village Preservation", "category": "cultural-org",
+      "url": "https://www.villagepreservation.org/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "Greenwich Village history org, blog + newsletter", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "municipal-art-society", "name": "Municipal Art Society of New York", "category": "cultural-org",
+      "url": "https://mas.org/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "urban design advocacy with a large membership", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "nyc-hdc", "name": "Historic Districts Council", "category": "cultural-org",
+      "url": "https://hdc.org/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "preservation community, newsletter", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "dwell", "name": "Dwell", "category": "interior-design",
+      "url": "https://www.dwell.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "interior design, regularly shows framed photography in situ", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "design-milk", "name": "Design Milk", "category": "interior-design",
+      "url": "https://design-milk.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "design blog, prints-in-interiors posts", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "sight-unseen", "name": "Sight Unseen", "category": "independent-magazine",
+      "url": "https://www.sightunseen.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "design/art audience with buying power", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "apartment-therapy", "name": "Apartment Therapy", "category": "interior-design",
+      "url": "https://www.apartmenttherapy.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "home decor at scale, art-wall features", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "atlas-obscura", "name": "Atlas Obscura", "category": "travel",
+      "url": "https://www.atlasobscura.com/", "route": "editorial-pitch", "route_url": "https://www.atlasobscura.com/contact", "contact": "",
+      "reaches": "curiosity/travel audience, publishes photo-led stories", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "messy-nessy", "name": "Messy Nessy Chic", "category": "nostalgia",
+      "url": "https://www.messynessychic.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "nostalgia/vintage-culture readers, ideal register for 2013 NYC", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "flashbak", "name": "Flashbak", "category": "nostalgia",
+      "url": "https://flashbak.com/", "route": "email", "route_url": "", "contact": "",
+      "reaches": "vintage photography nostalgia, accepts contributor posts", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "shorpy", "name": "Shorpy", "category": "nostalgia",
+      "url": "https://www.shorpy.com/", "route": "none", "route_url": "", "contact": "",
+      "reaches": "historic photo archive", "cost": 0, "status": "dormant",
+      "notes": "Covers pre-1970s material. Out of register; kept to prevent rediscovery."
+    },
+    {
+      "id": "fstoppers", "name": "Fstoppers", "category": "photography",
+      "url": "https://fstoppers.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "photographer audience (peer, not buyer)", "cost": 0, "status": "needs-verify",
+      "notes": "Reach is peers, not collectors. Low commercial priority."
+    },
+    {
+      "id": "feature-shoot", "name": "Feature Shoot", "category": "photography",
+      "url": "https://www.featureshoot.com/", "route": "email", "route_url": "", "contact": "",
+      "reaches": "photo-blog audience, series features", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "its-nice-that", "name": "It's Nice That", "category": "independent-magazine",
+      "url": "https://www.itsnicethat.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "creative industry", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "the-creative-independent", "name": "The Creative Independent", "category": "newsletter",
+      "url": "https://thecreativeindependent.com/", "route": "editorial-pitch", "route_url": "", "contact": "",
+      "reaches": "working-artist audience, publishes artist essays", "cost": 0, "status": "needs-verify"
+    },
+    {
+      "id": "52nd-street-project", "name": "The 52nd Street Project / local arts orgs", "category": "cultural-org",
+      "url": "https://52project.org/", "route": "none", "route_url": "", "contact": "",
+      "reaches": "community arts", "cost": 0, "status": "seed",
+      "notes": "Placeholder for the community-org tier; verify a real placement route before use."
+    },
+    {
+      "id": "analog-forever", "name": "Analogue Forever / film-photo community blogs", "category": "photography",
+      "url": "", "route": "", "route_url": "", "contact": "", "reaches": "",
+      "cost": 0, "status": "seed",
+      "notes": "Discovery target class: film-photography communities that feature 2010s digital street work."
+    },
+    {
+      "id": "nyc-subway-history", "name": "NYC transit / subway history blogs", "category": "urban-history",
+      "url": "", "route": "", "route_url": "", "contact": "", "reaches": "",
+      "cost": 0, "status": "seed",
+      "notes": "Discovery target class: transit-history blogs and forums that accept photo submissions."
+    },
+    {
+      "id": "podcast-photo-tiers", "name": "Photography-interview podcasts", "category": "podcast",
+      "url": "", "route": "", "route_url": "", "contact": "",
+      "reaches": "long-form audio, reaches collectors as well as photographers",
+      "cost": 0, "status": "seed",
+      "notes": "Discovery target class: interview podcasts that book independent photographers."
+    },
+    {
+      "id": "backlink-museum-blogs", "name": "Museum + archive blogs", "category": "backlink-referral",
+      "url": "", "route": "", "route_url": "", "contact": "",
+      "reaches": "authority links", "cost": 0, "status": "seed",
+      "notes": "Discovery target class: .org/.edu pages that link out to documentary photo projects."
+    }
+  ]
+}
