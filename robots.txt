@@ -1,0 +1,5 @@
+User-Agent: *
+Allow: /
+
+Host: https://archive4071.com
+Sitemap: https://archive4071.com/sitemap.xml
