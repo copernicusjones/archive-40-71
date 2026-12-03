@@ -41,11 +41,11 @@ export default function EditionsPage() {
               {[
                 ["Paper", siteConfig.craft.paper],
                 ["Ink", siteConfig.craft.ink],
-                ["Border", `${siteConfig.craft.borderDefault} standard · ${siteConfig.craft.borderLarge} on large`],
+                ["Border", siteConfig.tiers.map((tier) => `${tier.border} archival border on the ${tier.label} edition`).join(" · ")],
                 ["Certificate", siteConfig.craft.certificate],
                 ["Framing", siteConfig.craft.framing],
                 ["Dispatch", siteConfig.craft.leadTime],
-                ["Shipping", siteConfig.craft.shipping],
+                ["Shipping", siteConfig.commerce.checkoutEnabled ? siteConfig.craft.shipping : "Insured tracked shipping. Ask the studio for a quote before ordering."],
               ].map(([k, v]) => (
                 <div key={k} className="grid gap-2 border-b border-hair py-4 sm:grid-cols-3 sm:gap-6">
                   <dt className="meta">{k}</dt>
