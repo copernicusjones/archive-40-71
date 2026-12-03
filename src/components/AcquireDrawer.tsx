@@ -174,7 +174,9 @@ export function AcquireDrawer({
             <div className="flex justify-between gap-6">
               <dt className="meta">Shipping</dt>
               <dd className="max-w-[16rem] text-right text-[12px] text-paper">
-                {siteConfig.craft.shipping}
+                {siteConfig.commerce.checkoutEnabled
+                  ? siteConfig.craft.shipping
+                  : "Insured tracked shipping. Include your postal code and country in your enquiry for a quote before ordering."}
               </dd>
             </div>
           </dl>
